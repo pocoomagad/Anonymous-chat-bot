@@ -1,0 +1,6 @@
+
+class ValidateMessageException(Exception):
+    ...
+
+class BanException(Exception):
+    ...
